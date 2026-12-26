@@ -128,13 +128,26 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="bodies\celestial_body.c" />
+    <ClCompile Include="engine\camera_controller.c" />
     <ClCompile Include="engine\engine.c" />
+    <ClCompile Include="engine\interaction.c" />
+    <ClCompile Include="engine\render.c" />
+    <ClCompile Include="engine\scenarios.c" />
     <ClCompile Include="main.c" />
+    <ClCompile Include="ui\hud.c" />
+    <ClCompile Include="ui\ui.c" />
     <ClCompile Include="vector3\vector3.c" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="bodies\celestial_body.h" />
+    <ClInclude Include="engine\camera_controller.h" />
     <ClInclude Include="engine\engine.h" />
+    <ClInclude Include="engine\interaction.h" />
+    <ClInclude Include="engine\render.h" />
+    <ClInclude Include="engine\scenarios.h" />
+    <ClInclude Include="engine\vmath.h" />
+    <ClInclude Include="ui\hud.h" />
+    <ClInclude Include="ui\ui.h" />
     <ClInclude Include="vector3\vector3.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

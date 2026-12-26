@@ -25,5 +25,6 @@ void Vector3Div(Vector3* a, float value) {
 float Vector3MagSq(Vector3 v)
 {
 	float value = (v.x * v.x) + (v.y * v.y) + (v.z * v.z);
+	return value;
 }
 

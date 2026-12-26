@@ -21,6 +21,24 @@
     <ClCompile Include="engine\engine.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="engine\camera_controller.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="engine\interaction.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="engine\render.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="engine\scenarios.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\hud.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\ui.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="bodies\celestial_body.c">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -30,6 +48,27 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="engine\engine.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="engine\camera_controller.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="engine\interaction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="engine\render.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="engine\scenarios.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="engine\vmath.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\hud.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\ui.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="bodies\celestial_body.h">
